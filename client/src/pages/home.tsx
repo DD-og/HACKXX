@@ -9,6 +9,7 @@ import PrizesSection from "@/components/prizes-section";
 import FAQSection from "@/components/faq-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
+import FloatingActionButton from "@/components/floating-action-button";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
       <FAQSection />
       <ContactSection />
       <Footer />
+      <FloatingActionButton />
     </div>
   );
 }

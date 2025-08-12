@@ -1,6 +1,9 @@
 import { Trophy, Building, Handshake } from "lucide-react";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 export default function AboutSection() {
+  const titleRef = useScrollReveal();
+  const contentRef = useScrollReveal();
   const benefits = [
     {
       icon: Trophy,
@@ -22,8 +25,8 @@ export default function AboutSection() {
   return (
     <section id="about" className="py-20 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+        <div ref={titleRef} className="text-center mb-16 scroll-reveal">
+          <h2 className="text-4xl sm:text-5xl font-bold mb-6 neon-text animate-pulse-neon">
             Industry Problem Solvers
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
@@ -31,14 +34,18 @@ export default function AboutSection() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div ref={contentRef} className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center scroll-reveal">
           <div className="space-y-8">
             {benefits.map((benefit, index) => {
               const IconComponent = benefit.icon;
               return (
-                <div key={index} className="glass-morphism rounded-2xl p-8">
+                <div 
+                  key={index} 
+                  className="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-500 animate-slide-in-left"
+                  style={{ animationDelay: `${index * 0.2}s` }}
+                >
                   <div className="flex items-center mb-4">
-                    <div className="w-12 h-12 bg-electric-cyan rounded-xl flex items-center justify-center mr-4">
+                    <div className="w-12 h-12 bg-electric-cyan rounded-xl flex items-center justify-center mr-4 animate-rotate-glow">
                       <IconComponent className="text-deep-blue text-xl" />
                     </div>
                     <h3 className="text-2xl font-bold">{benefit.title}</h3>

@@ -1,6 +1,9 @@
 import { Search, Lightbulb, Rocket } from "lucide-react";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+import MatrixRain from "./matrix-rain";
 
 export default function StagesSection() {
+  const titleRef = useScrollReveal();
   const stages = [
     {
       number: 1,
@@ -53,13 +56,14 @@ export default function StagesSection() {
   ];
 
   return (
-    <section id="stages" className="py-20 cyber-grid relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+    <section id="stages" className="py-20 cyber-grid relative overflow-hidden">
+      <MatrixRain />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div ref={titleRef} className="text-center mb-16 scroll-reveal">
+          <h2 className="text-4xl sm:text-5xl font-bold mb-6 neon-text animate-pulse-neon">
             Three-Stage Journey
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto animate-fade-in-up">
             A carefully designed progression from problem identification to final prototype demonstration.
           </p>
         </div>
@@ -76,9 +80,11 @@ export default function StagesSection() {
             return (
               <div key={index} className="relative flex flex-col md:flex-row items-center mb-20 last:mb-0">
                 <div className={`md:w-1/2 ${isEven ? 'md:pr-12 order-2 md:order-1' : 'md:pl-12 order-3'}`}>
-                  <div className={`glass-morphism rounded-2xl p-8 hover:scale-105 transition-transform duration-300 ${isEven ? 'ml-16 md:ml-0' : 'mr-16 md:mr-0'}`}>
+                  <div className={`glass-morphism rounded-2xl p-8 hover:scale-105 transition-transform duration-500 animate-slide-in-${isEven ? 'left' : 'right'} ${isEven ? 'ml-16 md:ml-0' : 'mr-16 md:mr-0'}`}
+                    style={{ animationDelay: `${index * 0.3}s` }}
+                  >
                     <div className="flex items-center mb-4">
-                      <div className={`w-16 h-16 ${stage.bgColor} rounded-2xl flex items-center justify-center mr-4`}>
+                      <div className={`w-16 h-16 ${stage.bgColor} rounded-2xl flex items-center justify-center mr-4 animate-rotate-glow`}>
                         <IconComponent className="text-deep-blue text-2xl" />
                       </div>
                       <div>
@@ -90,8 +96,8 @@ export default function StagesSection() {
                     <p className="text-gray-300 mb-4">{stage.description}</p>
                     <ul className="text-sm text-gray-400 space-y-2">
                       {stage.features.map((feature, featureIndex) => (
-                        <li key={featureIndex} className="flex items-center">
-                          <div className={`w-2 h-2 rounded-full ${stage.number === 3 ? 'bg-neon-green' : 'bg-electric-cyan'} mr-2`}></div>
+                        <li key={featureIndex} className="flex items-center animate-fade-in-up" style={{ animationDelay: `${(index * 0.3) + (featureIndex * 0.1)}s` }}>
+                          <div className={`w-2 h-2 rounded-full ${stage.number === 3 ? 'bg-neon-green' : 'bg-electric-cyan'} mr-2 animate-pulse`}></div>
                           {feature}
                         </li>
                       ))}

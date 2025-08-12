@@ -56,20 +56,24 @@ export default function HeroSection() {
       <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-black mb-6 leading-tight">
-            <span className="block typewriter neon-text">HackX 2025</span>
+            <span className="block typewriter animate-pulse-neon">HackX 2025</span>
           </h1>
-          <p className="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4">
+          <p className="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4 animate-slide-in-left">
             Where Innovation Meets Industry
           </p>
-          <p className="text-lg sm:text-xl text-gray-300 mb-8">
+          <p className="text-lg sm:text-xl text-gray-300 mb-8 animate-slide-in-right">
             National Hackathon at Nirma University, Ahmedabad
           </p>
         </div>
         
         {/* Countdown Timer */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 max-w-2xl mx-auto">
-          {Object.entries(timeLeft).map(([unit, value]) => (
-            <div key={unit} className="glass-morphism rounded-xl p-4 text-center">
+          {Object.entries(timeLeft).map(([unit, value], index) => (
+            <div 
+              key={unit} 
+              className="glass-morphism rounded-xl p-4 text-center animate-bounce-in hover:scale-110 transition-transform duration-300"
+              style={{ animationDelay: `${index * 0.1}s` }}
+            >
               <div className="text-2xl sm:text-3xl font-bold text-neon-green">{value}</div>
               <div className="text-sm text-gray-400 capitalize">{unit}</div>
             </div>
