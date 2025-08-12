@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(210, 40%, 8%);
+  --foreground: hsl(0, 0%, 100%);
+  --card: hsl(210, 40%, 12%);
+  --card-foreground: hsl(0, 0%, 100%);
+  --popover: hsl(210, 40%, 12%);
+  --popover-foreground: hsl(0, 0%, 100%);
+  --primary: hsl(186, 100%, 50%);
+  --primary-foreground: hsl(210, 40%, 8%);
+  --secondary: hsl(95, 100%, 52%);
+  --secondary-foreground: hsl(210, 40%, 8%);
+  --muted: hsl(210, 40%, 15%);
+  --muted-foreground: hsl(210, 5%, 60%);
+  --accent: hsl(186, 100%, 50%);
+  --accent-foreground: hsl(210, 40%, 8%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 20%, 20%);
+  --input: hsl(210, 20%, 20%);
+  --ring: hsl(186, 100%, 50%);
+  --font-sans: 'Inter', sans-serif;
+  --radius: 1rem;
+  
+  /* Custom colors */
+  --deep-blue: hsl(210, 40%, 8%);
+  --electric-cyan: hsl(186, 100%, 50%);
+  --neon-green: hsl(95, 100%, 52%);
+  --dark-bg: hsl(0, 0%, 10%);
+  --card-bg: hsl(0, 0%, 16%);
+}
+
+.dark {
+  --background: hsl(210, 40%, 8%);
+  --foreground: hsl(0, 0%, 100%);
+  --card: hsl(210, 40%, 12%);
+  --card-foreground: hsl(0, 0%, 100%);
+  --popover: hsl(210, 40%, 12%);
+  --popover-foreground: hsl(0, 0%, 100%);
+  --primary: hsl(186, 100%, 50%);
+  --primary-foreground: hsl(210, 40%, 8%);
+  --secondary: hsl(95, 100%, 52%);
+  --secondary-foreground: hsl(210, 40%, 8%);
+  --muted: hsl(210, 40%, 15%);
+  --muted-foreground: hsl(210, 5%, 60%);
+  --accent: hsl(186, 100%, 50%);
+  --accent-foreground: hsl(210, 40%, 8%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 20%, 20%);
+  --input: hsl(210, 20%, 20%);
+  --ring: hsl(186, 100%, 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-morphism {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .cyber-grid {
+    background-image: 
+      linear-gradient(rgba(0, 245, 255, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 245, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+  }
+  
+  .neon-text {
+    text-shadow: 0 0 10px rgba(0, 245, 255, 0.8);
+  }
+  
+  .typewriter {
+    overflow: hidden;
+    border-right: 2px solid hsl(var(--electric-cyan));
+    white-space: nowrap;
+  }
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-20px); 
+  }
+}
+
+@keyframes glow {
+  from { 
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.5); 
+  }
+  to { 
+    box-shadow: 0 0 30px rgba(0, 245, 255, 0.8); 
+  }
+}
+
+@keyframes typewriter {
+  from { 
+    width: 0; 
+  }
+  to { 
+    width: 100%; 
+  }
+}
+
+@keyframes blink-caret {
+  from, to { 
+    border-color: transparent; 
+  }
+  50% { 
+    border-color: hsl(var(--electric-cyan)); 
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.animate-typewriter {
+  animation: typewriter 4s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+.particle {
+  position: absolute;
+  background: radial-gradient(circle, rgba(0, 245, 255, 0.8) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.gradient-text {
+  background: linear-gradient(45deg, hsl(var(--electric-cyan)), hsl(var(--neon-green)));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
