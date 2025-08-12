@@ -296,3 +296,103 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
+/* Additional advanced animations */
+@keyframes wave {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-8px) rotate(2deg); }
+  75% { transform: translateY(8px) rotate(-2deg); }
+}
+
+@keyframes zoom-in {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slide-in-down {
+  0% { transform: translateY(-30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scale-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@keyframes neon-border {
+  0%, 100% { 
+    border-color: rgba(0, 245, 255, 0.5); 
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.3); 
+  }
+  50% { 
+    border-color: rgba(57, 255, 20, 0.8); 
+    box-shadow: 0 0 25px rgba(57, 255, 20, 0.5); 
+  }
+}
+
+@keyframes text-glow {
+  0%, 100% { text-shadow: 0 0 10px currentColor; }
+  50% { text-shadow: 0 0 25px currentColor, 0 0 35px currentColor; }
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(0deg); }
+  15% { transform: rotate(-8deg); }
+  30% { transform: rotate(5deg); }
+  45% { transform: rotate(-3deg); }
+  60% { transform: rotate(2deg); }
+  75% { transform: rotate(-1deg); }
+}
+
+@keyframes magnetic-hover {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-5px) scale(1.02); }
+}
+
+@keyframes glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+}
+
+/* New animation utility classes */
+.animate-wave { animation: wave 2.5s ease-in-out infinite; }
+.animate-zoom-in { animation: zoom-in 0.8s ease-out forwards; }
+.animate-slide-in-down { animation: slide-in-down 0.7s ease-out forwards; }
+.animate-scale-pulse { animation: scale-pulse 2s ease-in-out infinite; }
+.animate-neon-border { animation: neon-border 3s ease-in-out infinite; }
+.animate-text-glow { animation: text-glow 2.5s ease-in-out infinite; }
+.animate-wobble { animation: wobble 1s ease-in-out; }
+.animate-magnetic-hover { animation: magnetic-hover 0.3s ease-out forwards; }
+.animate-glitch { animation: glitch 0.5s ease-in-out; }
+
+/* Enhanced hover effects */
+.hover-lift:hover { 
+  transform: translateY(-8px) scale(1.02); 
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.hover-glow:hover { 
+  box-shadow: 0 0 30px rgba(0, 245, 255, 0.6), 0 0 50px rgba(0, 245, 255, 0.3); 
+  transition: all 0.3s ease; 
+}
+
+.hover-neon:hover { 
+  text-shadow: 0 0 20px currentColor, 0 0 30px currentColor, 0 0 40px currentColor; 
+  transition: all 0.3s ease; 
+}
+
+.hover-rotate:hover { 
+  transform: rotate(5deg) scale(1.05); 
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.hover-wobble:hover { 
+  animation: wobble 0.8s ease-in-out; 
+}
+
+.hover-glitch:hover { 
+  animation: glitch 0.6s ease-in-out; 
+}

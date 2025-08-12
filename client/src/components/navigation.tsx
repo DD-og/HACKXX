@@ -37,11 +37,11 @@ export default function Navigation() {
     <nav className="fixed top-0 left-0 right-0 z-50 glass-morphism">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-electric-cyan rounded-lg flex items-center justify-center">
+          <div className="flex items-center space-x-2 hover-lift">
+            <div className="w-8 h-8 bg-electric-cyan rounded-lg flex items-center justify-center animate-rotate-glow hover-wobble">
               <Code className="text-deep-blue text-lg" />
             </div>
-            <span className="text-xl font-bold neon-text">HackX</span>
+            <span className="text-xl font-bold neon-text animate-text-glow hover-neon">HackX</span>
           </div>
           
           <div className="hidden md:block">
@@ -56,8 +56,8 @@ export default function Navigation() {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className={`hover:text-electric-cyan transition-colors duration-300 ${
-                    activeSection === link.id.substring(1) ? "text-electric-cyan" : ""
+                  className={`hover:text-electric-cyan transition-all duration-300 hover-lift hover-neon relative ${
+                    activeSection === link.id.substring(1) ? "text-electric-cyan animate-text-glow" : "hover-wobble"
                   }`}
                 >
                   {link.label}

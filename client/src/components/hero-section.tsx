@@ -56,13 +56,13 @@ export default function HeroSection() {
       <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-black mb-6 leading-tight">
-            <span className="block typewriter animate-pulse-neon">HackX 2025</span>
+            <span className="block typewriter animate-pulse-neon hover-neon animate-zoom-in animate-wave">HackX 2025</span>
           </h1>
-          <p className="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4 animate-slide-in-left">
+          <p className="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4 animate-slide-in-left animate-text-glow hover-lift">
             Where Innovation Meets Industry
           </p>
-          <p className="text-lg sm:text-xl text-gray-300 mb-8 animate-slide-in-right">
-            National Hackathon at Nirma University, Ahmedabad
+          <p className="text-lg sm:text-xl text-gray-300 mb-8 animate-slide-in-right hover-neon">
+            National Hackathon at <span className="text-electric-cyan animate-shimmer">Nirma University, Ahmedabad</span>
           </p>
         </div>
         
@@ -71,26 +71,26 @@ export default function HeroSection() {
           {Object.entries(timeLeft).map(([unit, value], index) => (
             <div 
               key={unit} 
-              className="glass-morphism rounded-xl p-4 text-center animate-bounce-in hover:scale-110 transition-transform duration-300"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="glass-morphism rounded-xl p-4 text-center animate-bounce-in hover-lift hover-glow animate-scale-pulse animate-neon-border"
+              style={{ animationDelay: `${index * 0.15}s` }}
             >
-              <div className="text-2xl sm:text-3xl font-bold text-neon-green">{value}</div>
-              <div className="text-sm text-gray-400 capitalize">{unit}</div>
+              <div className="text-2xl sm:text-3xl font-bold text-neon-green animate-shimmer animate-text-glow">{value}</div>
+              <div className="text-sm text-gray-400 capitalize hover-neon">{unit}</div>
             </div>
           ))}
         </div>
         
-        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in-up" style={{ animationDelay: "1s" }}>
           <Button 
             onClick={() => scrollToSection("#register")}
-            className="bg-gradient-to-r from-electric-cyan to-neon-green hover:from-neon-green hover:to-electric-cyan text-deep-blue px-8 py-4 rounded-full text-lg font-bold transform hover:scale-105 transition-all duration-300 neon-glow"
+            className="bg-gradient-to-r from-electric-cyan to-neon-green hover:from-neon-green hover:to-electric-cyan text-deep-blue px-8 py-4 rounded-full text-lg font-bold hover-lift hover-glow animate-scale-pulse animate-shimmer"
           >
             Register Now
           </Button>
           <Button 
             variant="outline"
             onClick={() => scrollToSection("#about")}
-            className="border-2 border-electric-cyan text-electric-cyan px-8 py-4 rounded-full text-lg font-medium hover:bg-electric-cyan hover:text-deep-blue transition-all duration-300"
+            className="border-2 border-electric-cyan text-electric-cyan px-8 py-4 rounded-full text-lg font-medium hover:bg-electric-cyan hover:text-deep-blue animate-neon-border hover-rotate"
           >
             Learn More
           </Button>
