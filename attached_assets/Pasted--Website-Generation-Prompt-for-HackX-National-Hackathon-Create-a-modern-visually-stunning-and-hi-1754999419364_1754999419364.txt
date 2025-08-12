@@ -1,0 +1,146 @@
+# Website Generation Prompt for HackX National Hackathon
+
+Create a modern, visually stunning, and highly functional website for **HackX**, a national-level hackathon focused on bridging the gap between academic innovation and industry needs. The website should embody cutting-edge design trends and create an immersive experience that makes visitors stop and say "wow."
+
+## Event Details
+- **Event Name**: HackX
+- **Tagline**: "Industry Problem Solvers - Bridging Innovation and Reality"
+- **Venue**: Nirma University, Ahmedabad, Gujarat
+- **Scale**: National Level Competition
+- **Focus**: Real-world industry problem solving through three distinct stages
+
+## Design Requirements
+
+### Visual Aesthetics
+- **Color Scheme**: Use a vibrant tech-forward palette with deep blues (#0D1B2A), electric cyan (#00F5FF), neon green accents (#39FF14), and dark backgrounds with gradient overlays
+- **Typography**: Modern, bold sans-serif fonts (like Inter, Poppins, or custom tech fonts)
+- **Layout**: Asymmetrical, dynamic layouts with floating elements and creative use of negative space
+- **Visual Style**: Futuristic tech aesthetic with glassmorphism effects, subtle animations, and holographic elements
+
+### Interactive Elements
+- **Hero Section**: Full-screen immersive experience with:
+  - Animated particle background or geometric patterns
+  - Typewriter effect for the main headline
+  - Floating 3D elements or subtle parallax scrolling
+  - Prominent CTA button with hover animations
+- **Navigation**: Sticky header with smooth scroll navigation and active section highlighting
+- **Micro-animations**: Hover effects, scroll-triggered animations, and loading transitions
+- **Interactive Timeline**: Animated timeline showing the three hackathon stages
+- **Live Counters**: Real-time registration count and countdown timer
+
+## Content Sections
+
+### 1. Hero Section
+- Eye-catching headline: "HackX 2025: Where Innovation Meets Industry"
+- Subheading: "National Hackathon at Nirma University"
+- Date and registration CTA
+- Background: Animated tech elements or video
+
+### 2. About Section
+- Mission statement about bridging academic innovation and industry needs
+- Key statistics (national level, industry partnerships, etc.)
+- Unique value proposition
+
+### 3. Three-Stage Process
+Create an interactive timeline or card-based layout showcasing:
+
+**Stage 1: Problem Identification (Institute Level)**
+- Icon: Magnifying glass or search symbol
+- Timeline: August-September
+- Description: Industry visits and problem documentation
+- Key features: Real industry engagement, comprehensive problem analysis
+
+**Stage 2: Solution Design & Screening (State Level)**
+- Icon: Lightbulb or blueprint symbol
+- Description: Innovative solution development and industry panel evaluation
+- Key features: Expert screening, feasibility assessment
+
+**Stage 3: Proof-of-Concept & Demonstration (Conference)**
+- Icon: Rocket or prototype symbol
+- Description: Tangible prototype development and conference presentation
+- Key features: Hardware realization, industry leader demonstration
+
+### 4. Why Participate Section
+- Real industry exposure
+- National recognition
+- IEEE support and funding opportunities
+- Networking with industry leaders
+- Practical problem-solving experience
+
+### 5. Industry Partners
+- Logos of committed companies
+- Testimonials from industry representatives
+- "30-minute commitment" highlight
+
+### 6. Venue Information
+- Nirma University details with modern presentation
+- Interactive map or 3D campus view
+- Accommodation and travel information
+- Local attractions for out-of-state participants
+
+### 7. Registration Section
+- Multi-step registration form with progress indicators
+- Team formation guidelines
+- Eligibility criteria
+- Important dates and deadlines
+
+### 8. Prizes & Recognition
+- Prize pool information
+- Recognition opportunities
+- Past winner spotlights (if applicable)
+- Industry internship/job opportunities
+
+### 9. FAQ Section
+- Expandable accordion-style FAQ
+- Common questions about stages, eligibility, submission requirements
+
+### 10. Contact & Support
+- Contact form with instant response
+- Social media integration
+- Organizer information
+- IEEE partnership details
+
+## Technical Features
+
+### Performance & Functionality
+- **Mobile-First Responsive Design**: Flawless experience across all devices
+- **Fast Loading**: Optimized images, lazy loading, and efficient code
+- **SEO Optimized**: Meta tags, structured data, and semantic HTML
+- **Accessibility**: WCAG compliance with proper contrast and navigation
+- **Progressive Web App Features**: Offline capability, push notifications for updates
+
+### Interactive Components
+- Registration form with real-time validation
+- Team dashboard for registered participants
+- Document upload system for submissions
+- Live chat support widget
+- Social media integration and sharing buttons
+- Newsletter signup with attractive incentives
+
+### Advanced Features
+- **Virtual Tour**: 360° campus tour or interactive map
+- **Live Updates**: Real-time announcements and updates section
+- **Participant Profiles**: Showcase registered teams and participants
+- **Countdown Timers**: Multiple timers for different deadlines
+- **Photo Gallery**: Past events, campus, and activities
+- **Blog/News Section**: Updates, tips, and industry insights
+
+## Content Tone & Messaging
+- **Energetic and Inspiring**: Motivate students to participate
+- **Professional yet Approachable**: Balance between industry seriousness and student accessibility
+- **Innovation-Focused**: Emphasize cutting-edge solutions and real-world impact
+- **Inclusive**: Welcome students from all backgrounds and disciplines
+- **Action-Oriented**: Clear calls-to-action throughout the site
+
+## Special Requirements
+- Integrate IEEE branding where appropriate
+- Highlight the unique three-stage process
+- Emphasize industry relevance and real-world problem solving
+- Showcase Nirma University as the prestigious venue
+- Include testimonials from industry partners and past participants
+- Mobile-optimized registration and submission processes
+
+## Design Inspiration Keywords
+- Cyberpunk aesthetics, holographic elements, floating UI components, gradient overlays, particle systems, glassmorphism, neumorphism, dark mode with neon accents, interactive data visualizations, 3D elements, smooth animations, parallax scrolling, and futuristic typography.
+
+Create a website that not only informs but inspires, making HackX the most anticipated hackathon event that students and industry professionals alike will remember and talk about.
