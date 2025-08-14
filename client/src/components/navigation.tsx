@@ -41,7 +41,7 @@ export default function Navigation() {
             <img 
               src="@assets/image_1755191629126.png" 
               alt="HackX Logo" 
-              className="h-10 w-auto animate-rotate-glow hover-wobble"
+              className="h-10 w-auto hover-wobble"
             />
             <span className="text-xl font-bold neon-text animate-text-glow hover-neon">HackX</span>
           </div>

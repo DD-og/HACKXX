@@ -93,7 +93,7 @@ export default function StagesSection() {
                     style={{ animationDelay: `${index * 0.3}s` }}
                   >
                     <div className="flex items-center mb-4">
-                      <div className={`w-16 h-16 ${stage.bgColor} rounded-2xl flex items-center justify-center mr-4 animate-rotate-glow`}>
+                      <div className={`w-16 h-16 ${stage.bgColor} rounded-2xl flex items-center justify-center mr-4`}>
                         <IconComponent className="text-deep-blue text-2xl" />
                       </div>
                       <div>

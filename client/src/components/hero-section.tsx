@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import AnimatedBackground from "./animated-background";
-import { useQuery } from "@tanstack/react-query";
+
 
 export default function HeroSection() {
   const [timeLeft, setTimeLeft] = useState({
@@ -12,9 +12,7 @@ export default function HeroSection() {
     seconds: 0,
   });
 
-  const { data: registrationData } = useQuery({
-    queryKey: ["/api/registrations/count"],
-  });
+
 
   useEffect(() => {
     const targetDate = new Date("2025-08-15T00:00:00").getTime();
@@ -89,7 +87,7 @@ export default function HeroSection() {
         
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in-up" style={{ animationDelay: "1s" }}>
           <Button 
-            onClick={() => scrollToSection("#register")}
+            onClick={() => window.open("https://forms.google.com/", "_blank")}
             className="bg-gradient-to-r from-electric-cyan to-neon-green hover:from-neon-green hover:to-electric-cyan text-deep-blue px-8 py-4 rounded-full text-lg font-bold hover-lift hover-glow animate-scale-pulse animate-shimmer"
           >
             Register Now
@@ -103,12 +101,7 @@ export default function HeroSection() {
           </Button>
         </div>
         
-        <div className="mt-12 text-center">
-          <p className="text-sm text-gray-400 mb-2">Registration Status</p>
-          <p className="text-lg font-semibold text-neon-green">
-            {(registrationData as { count: number })?.count || 0} students registered
-          </p>
-        </div>
+
       </div>
       
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">

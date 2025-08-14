@@ -255,7 +255,7 @@
 }
 
 .animate-rotate-glow {
-  animation: rotate-glow 4s linear infinite;
+  /* Animation disabled per user request */
 }
 
 .animate-bounce-in {
