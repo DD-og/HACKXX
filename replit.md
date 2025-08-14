@@ -2,7 +2,17 @@
 
 ## Overview
 
-HackX is a modern, full-stack web application for a national-level hackathon focused on bridging academic innovation with industry needs. The platform serves as the primary registration and information hub for a three-stage competition held at Nirma University, Ahmedabad. The application features a futuristic tech aesthetic with dynamic animations, real-time registration tracking, and comprehensive event information management.
+HackX is a modern, full-stack web application for a national-level hackathon titled "Industry Problem Solvers" focused on bridging the gap between academic innovation and industry needs. The platform serves as the primary registration and information hub for a three-stage competition held at Nirma University, Ahmedabad, culminating in the AISYWLC Conference. The application features a futuristic tech aesthetic with dynamic animations, real-time registration tracking, comprehensive event information management, and includes the official HackX cyberpunk-style logo with electric cyan and neon green design elements.
+
+### Recent Changes (August 2025)
+- Successfully migrated from Replit Agent to standard Replit environment
+- Integrated official HackX logo throughout the application
+- Updated hackathon process to reflect final three-stage structure:
+  - Stage 1: Problem Identification (Institute Level) - Aug 15-Sep 15, 2025
+  - Stage 2: Solution Design & Screening (State Level) - Sep 30-Oct 25, 2025  
+  - Stage 3: Proof-of-Concept & Demonstration (AISYWLC Conference)
+- Enhanced industry partnership details with specific domain focus areas
+- Added entrepreneurial development and incubation support information
 
 ## User Preferences
 

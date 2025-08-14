@@ -9,12 +9,15 @@ export default function StagesSection() {
       number: 1,
       icon: Search,
       title: "Problem Identification",
-      subtitle: "August - September",
-      description: "Institute Level Competition",
+      subtitle: "Institute Level",
+      timeline: "15 August - 15 September 2025",
+      description: "Industry engagement and real-world challenge documentation",
       features: [
-        "Industry visits and engagement",
-        "Comprehensive problem analysis",
-        "Real-world challenge documentation",
+        "Partner industry collaboration (Finance, AI, Cybersecurity, Healthcare)",
+        "Independent industry engagement option",
+        "Maximum 5 teams per company (first-come, first-served)",
+        "Comprehensive problem documentation required",
+        "WIE SBNU manages official correspondence",
       ],
       image: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
       alt: "Students collaborating on problem identification",
@@ -26,11 +29,14 @@ export default function StagesSection() {
       icon: Lightbulb,
       title: "Solution Design & Screening",
       subtitle: "State Level",
-      description: "Innovative Development Phase",
+      timeline: "30 September - 25 October 2025",
+      description: "Innovative solution development and expert evaluation",
       features: [
-        "Expert panel evaluation",
-        "Feasibility assessment",
-        "Industry mentor guidance",
+        "Detailed solution proposals and flowcharts",
+        "Evaluation by collaborating universities",
+        "Assessment on feasibility, innovation, scalability",
+        "Focus on conceptualization and planning",
+        "Industry panel screening process",
       ],
       image: "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
       alt: "Innovation and solution design process",
@@ -40,13 +46,16 @@ export default function StagesSection() {
     {
       number: 3,
       icon: Rocket,
-      title: "Proof-of-Concept & Demo",
-      subtitle: "National Conference",
-      description: "Final Prototype Presentation",
+      title: "Proof-of-Concept & Demonstration",
+      subtitle: "AISYWLC Conference",
+      timeline: "Conference Presentation",
+      description: "Hardware realization and industry demonstration",
       features: [
-        "Hardware realization",
-        "Industry leader demonstrations",
-        "National recognition ceremony",
+        "Tangible proof-of-concept development",
+        "Support and resources for prototype building",
+        "Demonstration to industry leaders",
+        "Evaluation on functionality and innovation",
+        "Entrepreneurial development and incubation support",
       ],
       image: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
       alt: "Conference presentation and industry networking",
@@ -90,6 +99,7 @@ export default function StagesSection() {
                       <div>
                         <h3 className="text-2xl font-bold">Stage {stage.number}</h3>
                         <p className={stage.textColor}>{stage.subtitle}</p>
+                        <p className="text-sm text-gray-400">{stage.timeline}</p>
                       </div>
                     </div>
                     <h4 className="text-xl font-semibold mb-4">{stage.title}</h4>

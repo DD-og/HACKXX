@@ -17,7 +17,7 @@ export default function HeroSection() {
   });
 
   useEffect(() => {
-    const targetDate = new Date("2025-08-01T00:00:00").getTime();
+    const targetDate = new Date("2025-08-15T00:00:00").getTime();
 
     const updateCountdown = () => {
       const now = new Date().getTime();
@@ -55,14 +55,21 @@ export default function HeroSection() {
       
       <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
+          <div className="flex justify-center mb-6">
+            <img 
+              src="@assets/image_1755191629126.png" 
+              alt="HackX Logo" 
+              className="h-32 sm:h-40 lg:h-48 w-auto animate-pulse-neon hover-neon animate-zoom-in"
+            />
+          </div>
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-black mb-6 leading-tight">
-            <span className="block typewriter animate-pulse-neon hover-neon animate-zoom-in animate-wave">HackX 2025</span>
+            <span className="block typewriter animate-pulse-neon hover-neon animate-wave">2025</span>
           </h1>
           <p className="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4 animate-slide-in-left animate-text-glow hover-lift">
-            Where Innovation Meets Industry
+            Industry Problem Solvers
           </p>
           <p className="text-lg sm:text-xl text-gray-300 mb-8 animate-slide-in-right hover-neon">
-            National Hackathon at <span className="text-electric-cyan animate-shimmer">Nirma University, Ahmedabad</span>
+            Bridging Innovation and Reality at <span className="text-electric-cyan animate-shimmer">Nirma University</span>
           </p>
         </div>
         

@@ -8,17 +8,17 @@ export default function AboutSection() {
     {
       icon: Trophy,
       title: "National Recognition",
-      description: "Compete at a national level with participants from premier institutions across India.",
+      description: "Participate in a prestigious national competition culminating at the AISYWLC Conference with industry leaders.",
     },
     {
       icon: Building,
       title: "Real Industry Problems",
-      description: "Work on actual challenges faced by leading companies and organizations.",
+      description: "Engage with partner companies in Finance, AI, Cybersecurity, Healthcare, and Manufacturing domains.",
     },
     {
       icon: Handshake,
-      title: "IEEE Partnership",
-      description: "Backed by IEEE with funding opportunities and technical support.",
+      title: "Entrepreneurial Development",
+      description: "Receive incubation support, mentorship, and networking opportunities to bring innovations to market.",
     },
   ];
 
@@ -30,7 +30,7 @@ export default function AboutSection() {
             Industry Problem Solvers
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Bridging Innovation and Reality through a revolutionary three-stage hackathon that connects academic brilliance with real-world industry challenges.
+            A revolutionary three-stage national hackathon designed to bridge the gap between academic innovation and industry needs. Students engage directly with industries, develop tangible solutions, and present to industry leaders for real-world impact.
           </p>
         </div>
         
