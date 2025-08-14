@@ -43,25 +43,25 @@ export default function WhyParticipateSection() {
   return (
     <section className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+        <div className="text-center mb-12 lg:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 lg:mb-6 neon-text">
             Why Join HackX?
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
             Unlock opportunities that go beyond traditional hackathons.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {benefits.map((benefit, index) => {
             const IconComponent = benefit.icon;
             return (
-              <div key={index} className="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
-                <div className={`w-16 h-16 ${benefit.color === 'electric-cyan' ? 'bg-electric-cyan/20' : 'bg-neon-green/20'} rounded-2xl flex items-center justify-center mb-6`}>
-                  <IconComponent className={`${benefit.color === 'electric-cyan' ? 'text-electric-cyan' : 'text-neon-green'} text-2xl`} />
+              <div key={index} className="glass-morphism rounded-2xl p-6 lg:p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                <div className={`w-14 h-14 lg:w-16 lg:h-16 ${benefit.color === 'electric-cyan' ? 'bg-electric-cyan/20' : 'bg-neon-green/20'} rounded-2xl flex items-center justify-center mb-4 lg:mb-6 mx-auto lg:mx-0`}>
+                  <IconComponent className={`${benefit.color === 'electric-cyan' ? 'text-electric-cyan' : 'text-neon-green'} text-xl lg:text-2xl`} />
                 </div>
-                <h3 className="text-xl font-bold mb-4">{benefit.title}</h3>
-                <p className="text-gray-400">{benefit.description}</p>
+                <h3 className="text-lg lg:text-xl font-bold mb-3 lg:mb-4 text-center lg:text-left">{benefit.title}</h3>
+                <p className="text-gray-400 text-sm lg:text-base text-center lg:text-left leading-relaxed">{benefit.description}</p>
               </div>
             );
           })}

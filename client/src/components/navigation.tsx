@@ -1,8 +1,11 @@
 import { useState, useEffect } from "react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Code } from "lucide-react";
 
 export default function Navigation() {
   const [activeSection, setActiveSection] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -68,10 +71,44 @@ export default function Navigation() {
             </div>
           </div>
           
-          <button className="md:hidden text-white">
-            <i className="fas fa-bars text-xl"></i>
-          </button>
+          <div className="md:hidden">
+            <Button
+              variant="ghost"
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-electric-cyan hover:bg-electric-cyan/10 p-2"
+              data-testid="button-mobile-menu"
+            >
+              {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </Button>
+          </div>
         </div>
+        
+        {/* Mobile Menu */}
+        {isOpen && (
+          <div className="md:hidden glass-morphism border-t border-gray-700">
+            <div className="px-2 pt-2 pb-3 space-y-1">
+              {[
+                { id: "#about", label: "About" },
+                { id: "#stages", label: "Stages" },
+                { id: "#venue", label: "Venue" },
+                { id: "#prizes", label: "Prizes" },
+                { id: "#contact", label: "Contact" },
+              ].map((link) => (
+                <button
+                  key={link.id}
+                  onClick={() => {
+                    scrollToSection(link.id);
+                    setIsOpen(false);
+                  }}
+                  className="block px-3 py-2 text-base font-medium text-white hover:text-electric-cyan hover:bg-electric-cyan/10 rounded-md transition-all duration-300 w-full text-left"
+                  data-testid={`link-mobile-${link.label.toLowerCase()}`}
+                >
+                  {link.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </nav>
   );
