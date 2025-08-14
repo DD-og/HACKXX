@@ -1,0 +1,72 @@
+Hackathon: Industry Problem Solvers
+This hackathon is designed to bridge the gap between academic innovation and industry needs,
+providing students with a unique opportunity to identify real-world challenges and develop tangible
+solutions. The program will take place in three distinct 3 stages, culminating in a demonstration at a
+state-level conference.
+This hackathon will also promote entrepreneurial development by encouraging participants to refine
+their solutions into viable business ideas. Selected projects with strong potential may be provided
+incubation support, including mentorship, resources, and networking opportunities to help bring their
+innovations to market.
+Stage 1: Problem Identification (Institute Level)
+Objective:
+For students to engage directly with industries in order to identify and document relevant real-world
+challenges that will serve as the basis for their hackathon projects.
+Timeline:
+• 15 August 2025 – 15 September 2025: Initial round for problem identification through physical
+industry visits, online meetings, or interactions with industry experts.
+Approach:
+Participants may select one of the following two approaches for problem identification:
+Option 1: Collaboration with Partner Industries
+• The organizing committee (WIE) has secured collaborations with companies across various
+domains, including finance, artificial intelligence, cybersecurity, healthcare, and manufacturing.
+• Teams can opt for a specific domain and corresponding industry partner.
+• Each partner organization can accommodate a maximum of five (5) teams on a first-come, first-
+served basis. Once the limit is reached, no further teams will be assigned to that organization.
+• All official correspondence with partner companies will be managed by WIE SBNU to ensure
+streamlined communication and minimize administrative burden on participants and companies
+alike.
+Option 2: Independent Industry Engagement
+• Teams may independently identify an industry and secure a collaboration to address a relevant
+problem statement.
+• The organizing committee will provide a professional outreach email template to facilitate
+communication with potential industry partners.
+• A maximum of five (5) teams will be permitted to work with the same self-identified company,
+on a first-come, first-served basis. Proof of collaboration must be submitted for verification.
+Contingency Provision:
+Should industry slots be filled, the organizing committee will arrange three (3) online webinars with
+domain experts. Teams will be able to formulate their problem statements based on insights provided
+during these sessions.
+Process:
+• Students will explore various industries to observe operations, interview personnel, and pinpoint
+specific challenges or inefficiencies.
+• Each student team will be required to create a comprehensive problem document outlining the
+identified problem, its scope, impact, and any existing attempts at solutions.
+• The depth and relevance of the identified problem, along with the clarity of its documentation,
+will be key evaluation criteria.
+Evaluation: This round will be evaluated at the institute level. Consideration can be given to
+inviting industry representatives to participate in this initial evaluation to ensure industry
+relevance.
+Stage 2: Solution Design & Screening (State Level)
+Objective: Students will develop potential solutions for the problems identified in Stage 1.
+Timeline: 30 September to 25 October
+Process:
+• Shortlisted teams from Stage 1 will be tasked with designing innovative solutions to their
+chosen problems. This stage focuses on conceptualization and detailed planning rather than
+physical implementation.
+• Teams will present their proposed solutions through detailed proposals, flowcharts and
+documentation.
+• Evaluation: The evaluation will be conducted by the respective collaborating universities
+associated with each team’s university. Solutions will be assessed on parameters such as
+feasibility, innovation, scalability, and potential impact. Only the most promising and well-
+structured solutions will qualify for Stage 3.
+Stage 3: Proof-of-Concept & Demonstration (Conference)
+Objective: Teams will develop a tangible proof-of-concept or prototype of their solution and
+demonstrate it to industry leaders.
+Timeline: To be presented during the AISYWLC Conference
+Process:
+• Teams advancing from Stage 2 will receive support and resources (where possible) to develop a
+Proof-of-Concept (PoC) or a basic prototype. This stage emphasizes the hardware realization or
+practical application of their proposed solution.
+• All PoC teams will be invited to participate and demonstrate their solutions at “AISYWLC”.
+Winner Selection: The Industry Panel will evaluate the PoCs based on functionality, innovation,
+practicality, and presentation during the conference. They will then decide the winning solution.
