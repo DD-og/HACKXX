@@ -1,0 +1,1123 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackX 2025 - Where Innovation Meets Industry | National Hackathon</title>
+    <meta name="description" content="Join HackX 2025, a national-level hackathon at Nirma University bridging academic innovation and industry needs. Register now for this three-stage competition.">
+    <meta name="keywords" content="hackathon, HackX, Nirma University, innovation, industry, national competition, tech">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-blue': '#0D1B2A',
+                        'electric-cyan': '#00F5FF',
+                        'neon-green': '#39FF14',
+                        'dark-bg': '#1A1A1A',
+                        'card-bg': '#2A2A2A'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'cyber-grid': 'linear-gradient(rgba(0,245,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(0,245,255,0.1) 1px, transparent 1px)'
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'typewriter': 'typewriter 4s steps(40, end), blink-caret 0.75s step-end infinite'
+                    }
+                }
+            }
+        };
+    </script>
+    
+    <style>
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .cyber-grid {
+            background-image: 
+                linear-gradient(rgba(0,245,255,0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,245,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(0,245,255,0.5);
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0,245,255,0.8);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 20px rgba(0,245,255,0.5); }
+            to { box-shadow: 0 0 30px rgba(0,245,255,0.8); }
+        }
+        
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        @keyframes blink-caret {
+            from, to { border-color: transparent; }
+            50% { border-color: #00F5FF; }
+        }
+        
+        .typewriter {
+            overflow: hidden;
+            border-right: 2px solid #00F5FF;
+            white-space: nowrap;
+            animation: typewriter 4s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        
+        .particle-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(0,245,255,0.8) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-deep-blue text-white overflow-x-hidden">
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-morphism">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-electric-cyan rounded-lg flex items-center justify-center">
+                        <i class="fas fa-code text-deep-blue text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold neon-text">HackX</span>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-electric-cyan transition-colors duration-300">About</a>
+                        <a href="#stages" class="hover:text-electric-cyan transition-colors duration-300">Stages</a>
+                        <a href="#venue" class="hover:text-electric-cyan transition-colors duration-300">Venue</a>
+                        <a href="#prizes" class="hover:text-electric-cyan transition-colors duration-300">Prizes</a>
+                        <a href="#contact" class="hover:text-electric-cyan transition-colors duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <button class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center cyber-grid">
+        <div class="particle-bg">
+            <div class="particle w-2 h-2" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+            <div class="particle w-1 h-1" style="top: 60%; left: 80%; animation-delay: 2s;"></div>
+            <div class="particle w-3 h-3" style="top: 80%; left: 20%; animation-delay: 4s;"></div>
+            <div class="particle w-1 h-1" style="top: 30%; right: 15%; animation-delay: 1s;"></div>
+            <div class="particle w-2 h-2" style="top: 70%; right: 40%; animation-delay: 3s;"></div>
+        </div>
+        
+        <div class="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h1 class="text-4xl sm:text-6xl lg:text-8xl font-black mb-6 leading-tight">
+                    <span class="block typewriter neon-text">HackX 2025</span>
+                </h1>
+                <p class="text-xl sm:text-2xl lg:text-3xl font-light text-electric-cyan mb-4">
+                    Where Innovation Meets Industry
+                </p>
+                <p class="text-lg sm:text-xl text-gray-300 mb-8">
+                    National Hackathon at Nirma University, Ahmedabad
+                </p>
+            </div>
+            
+            <!-- Countdown Timer -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 max-w-2xl mx-auto" data-mock="true">
+                <div class="glass-morphism rounded-xl p-4 text-center">
+                    <div class="text-2xl sm:text-3xl font-bold text-neon-green" data-bind="countdown.days">120</div>
+                    <div class="text-sm text-gray-400">Days</div>
+                </div>
+                <div class="glass-morphism rounded-xl p-4 text-center">
+                    <div class="text-2xl sm:text-3xl font-bold text-neon-green" data-bind="countdown.hours">15</div>
+                    <div class="text-sm text-gray-400">Hours</div>
+                </div>
+                <div class="glass-morphism rounded-xl p-4 text-center">
+                    <div class="text-2xl sm:text-3xl font-bold text-neon-green" data-bind="countdown.minutes">32</div>
+                    <div class="text-sm text-gray-400">Minutes</div>
+                </div>
+                <div class="glass-morphism rounded-xl p-4 text-center">
+                    <div class="text-2xl sm:text-3xl font-bold text-neon-green" data-bind="countdown.seconds">45</div>
+                    <div class="text-sm text-gray-400">Seconds</div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <button class="bg-gradient-to-r from-electric-cyan to-neon-green hover:from-neon-green hover:to-electric-cyan text-deep-blue px-8 py-4 rounded-full text-lg font-bold transform hover:scale-105 transition-all duration-300 neon-glow" data-event="click:handleRegistration">
+                    Register Now
+                </button>
+                <button class="border-2 border-electric-cyan text-electric-cyan px-8 py-4 rounded-full text-lg font-medium hover:bg-electric-cyan hover:text-deep-blue transition-all duration-300">
+                    Learn More
+                </button>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-sm text-gray-400 mb-2">Registration Status</p>
+                <p class="text-lg font-semibold text-neon-green" data-bind="registrationCount" data-mock="true">2,847 students registered</p>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-electric-cyan text-2xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Industry Problem Solvers
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                    Bridging Innovation and Reality through a revolutionary three-stage hackathon that connects academic brilliance with real-world industry challenges.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="glass-morphism rounded-2xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-electric-cyan rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-trophy text-deep-blue text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">National Recognition</h3>
+                        </div>
+                        <p class="text-gray-300">
+                            Compete at a national level with participants from premier institutions across India.
+                        </p>
+                    </div>
+                    
+                    <div class="glass-morphism rounded-2xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-neon-green rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-industry text-deep-blue text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Real Industry Problems</h3>
+                        </div>
+                        <p class="text-gray-300">
+                            Work on actual challenges faced by leading companies and organizations.
+                        </p>
+                    </div>
+                    
+                    <div class="glass-morphism rounded-2xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-electric-cyan rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-handshake text-deep-blue text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">IEEE Partnership</h3>
+                        </div>
+                        <p class="text-gray-300">
+                            Backed by IEEE with funding opportunities and technical support.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Modern tech innovation concept with holographic elements and data visualization -->
+                    <img src="https://pixabay.com/get/g9817a54de0b9b0f8d1dba464ae5fe80e1390ac4a54ef689b02f05da3687bc82a172cefa2d81c11b373100e2e00ee9f2c5a378f0697d1df324492c1f0944af245_1280.jpg" 
+                         alt="Tech innovation abstract visualization" 
+                         class="rounded-2xl shadow-2xl w-full" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-blue/50 to-transparent rounded-2xl"></div>
+                    
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-neon-green/20 rounded-full animate-float"></div>
+                    <div class="absolute -bottom-6 -left-6 w-16 h-16 bg-electric-cyan/20 rounded-full animate-float" style="animation-delay: 1s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Three Stages Section -->
+    <section id="stages" class="py-20 cyber-grid relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Three-Stage Journey
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    A carefully designed progression from problem identification to final prototype demonstration.
+                </p>
+            </div>
+            
+            <!-- Interactive Timeline -->
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-electric-cyan via-neon-green to-electric-cyan transform md:-translate-x-1/2"></div>
+                
+                <!-- Stage 1 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-20">
+                    <div class="md:w-1/2 md:pr-12 order-2 md:order-1">
+                        <div class="glass-morphism rounded-2xl p-8 ml-16 md:ml-0 hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center mb-4">
+                                <div class="w-16 h-16 bg-electric-cyan rounded-2xl flex items-center justify-center mr-4">
+                                    <i class="fas fa-search text-deep-blue text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold">Stage 1</h3>
+                                    <p class="text-electric-cyan">August - September</p>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-4">Problem Identification</h4>
+                            <p class="text-gray-300 mb-4">Institute Level Competition</p>
+                            <ul class="text-sm text-gray-400 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>Industry visits and engagement</li>
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>Comprehensive problem analysis</li>
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>Real-world challenge documentation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-16 h-16 bg-electric-cyan rounded-full flex items-center justify-center relative z-10 order-1 md:order-2 mb-4 md:mb-0">
+                        <div class="w-8 h-8 bg-deep-blue rounded-full flex items-center justify-center">
+                            <span class="text-electric-cyan font-bold">1</span>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12 order-3">
+                        <!-- Hackathon participants coding and collaborating -->
+                        <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+                             alt="Students collaborating on problem identification" 
+                             class="rounded-2xl shadow-lg" />
+                    </div>
+                </div>
+                
+                <!-- Stage 2 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-20">
+                    <div class="md:w-1/2 md:pr-12">
+                        <!-- Team of developers working on innovative solutions -->
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+                             alt="Innovation and solution design process" 
+                             class="rounded-2xl shadow-lg" />
+                    </div>
+                    <div class="w-16 h-16 bg-neon-green rounded-full flex items-center justify-center relative z-10 my-4 md:my-0">
+                        <div class="w-8 h-8 bg-deep-blue rounded-full flex items-center justify-center">
+                            <span class="text-neon-green font-bold">2</span>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="glass-morphism rounded-2xl p-8 mr-16 md:mr-0 hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center mb-4">
+                                <div class="w-16 h-16 bg-neon-green rounded-2xl flex items-center justify-center mr-4">
+                                    <i class="fas fa-lightbulb text-deep-blue text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold">Stage 2</h3>
+                                    <p class="text-neon-green">State Level</p>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-4">Solution Design & Screening</h4>
+                            <p class="text-gray-300 mb-4">Innovative Development Phase</p>
+                            <ul class="text-sm text-gray-400 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-check text-electric-cyan mr-2"></i>Expert panel evaluation</li>
+                                <li class="flex items-center"><i class="fas fa-check text-electric-cyan mr-2"></i>Feasibility assessment</li>
+                                <li class="flex items-center"><i class="fas fa-check text-electric-cyan mr-2"></i>Industry mentor guidance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stage 3 -->
+                <div class="relative flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 md:pr-12 order-2 md:order-1">
+                        <div class="glass-morphism rounded-2xl p-8 ml-16 md:ml-0 hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-r from-electric-cyan to-neon-green rounded-2xl flex items-center justify-center mr-4">
+                                    <i class="fas fa-rocket text-deep-blue text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold">Stage 3</h3>
+                                    <p class="text-transparent bg-gradient-to-r from-electric-cyan to-neon-green bg-clip-text">National Conference</p>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-4">Proof-of-Concept & Demo</h4>
+                            <p class="text-gray-300 mb-4">Final Prototype Presentation</p>
+                            <ul class="text-sm text-gray-400 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>Hardware realization</li>
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>Industry leader demonstrations</li>
+                                <li class="flex items-center"><i class="fas fa-check text-neon-green mr-2"></i>National recognition ceremony</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-16 h-16 bg-gradient-to-r from-electric-cyan to-neon-green rounded-full flex items-center justify-center relative z-10 order-1 md:order-2 mb-4 md:mb-0 animate-glow">
+                        <div class="w-8 h-8 bg-deep-blue rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">3</span>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12 order-3">
+                        <!-- Industry professionals in conference setting -->
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+                             alt="Conference presentation and industry networking" 
+                             class="rounded-2xl shadow-lg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Three Stages Section -->
+
+    <!-- @COMPONENT: Why Participate Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Why Join HackX?
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Unlock opportunities that go beyond traditional hackathons.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: benefits.map(benefit => ( -->
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-electric-cyan/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-building text-electric-cyan text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Real Industry Exposure</h3>
+                    <p class="text-gray-400">Work directly with industry partners on actual challenges they're facing today.</p>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-neon-green/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-medal text-neon-green text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">National Recognition</h3>
+                    <p class="text-gray-400">Gain recognition from industry leaders and academic institutions across India.</p>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-electric-cyan/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-electric-cyan text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Expert Networking</h3>
+                    <p class="text-gray-400">Connect with industry professionals, mentors, and like-minded innovators.</p>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-neon-green/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-graduation-cap text-neon-green text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Skill Development</h3>
+                    <p class="text-gray-400">Enhance your technical and problem-solving skills through real-world challenges.</p>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-electric-cyan/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-briefcase text-electric-cyan text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Career Opportunities</h3>
+                    <p class="text-gray-400">Access exclusive internship and job opportunities with participating companies.</p>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl p-8 hover:scale-105 transition-all duration-300 hover:border-electric-cyan">
+                    <div class="w-16 h-16 bg-neon-green/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-dollar-sign text-neon-green text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">IEEE Funding</h3>
+                    <p class="text-gray-400">Access funding opportunities and technical support from IEEE partnership.</p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Why Participate Section -->
+
+    <!-- @COMPONENT: Venue Section -->
+    <section id="venue" class="py-20 cyber-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                        Venue: Nirma University
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Experience innovation at one of India's premier technological institutions in the vibrant city of Ahmedabad, Gujarat.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-electric-cyan/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-electric-cyan"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Prime Location</h3>
+                                <p class="text-gray-400">Sarkhej-Gandhinagar Highway, Ahmedabad, Gujarat - easily accessible from major cities.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-neon-green/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-building text-neon-green"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Modern Facilities</h3>
+                                <p class="text-gray-400">State-of-the-art labs, high-speed internet, and collaborative spaces designed for innovation.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-electric-cyan/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-bed text-electric-cyan"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold mb-2">Accommodation</h3>
+                                <p class="text-gray-400">On-campus hostel facilities and nearby partner hotels for out-of-state participants.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-8 border-2 border-electric-cyan text-electric-cyan px-6 py-3 rounded-xl hover:bg-electric-cyan hover:text-deep-blue transition-all duration-300">
+                        <i class="fas fa-directions mr-2"></i>Get Directions
+                    </button>
+                </div>
+                
+                <div class="relative">
+                    <!-- Aerial view of modern university campus -->
+                    <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                         alt="Aerial view of Nirma University campus" 
+                         class="rounded-2xl shadow-2xl w-full" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-blue/30 to-transparent rounded-2xl"></div>
+                    
+                    <!-- Interactive Elements -->
+                    <div class="absolute top-4 right-4 glass-morphism rounded-xl p-3">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-3 h-3 bg-neon-green rounded-full animate-pulse"></div>
+                            <span class="text-sm font-medium">Live Campus Tour</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Venue Section -->
+
+    <!-- @COMPONENT: Registration Section -->
+    <section id="register" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Secure Your Spot
+                </h2>
+                <p class="text-xl text-gray-300">
+                    Join the next generation of industry problem solvers.
+                </p>
+            </div>
+            
+            <div class="glass-morphism rounded-2xl p-8">
+                <!-- @FUNCTIONALITY: Multi-step registration form with real-time validation -->
+                <form class="space-y-8" data-implementation="Implement multi-step form with validation">
+                    <!-- Progress Indicator -->
+                    <div class="flex items-center justify-between mb-8" data-mock="true">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-electric-cyan rounded-full flex items-center justify-center text-deep-blue font-bold">1</div>
+                            <div class="w-12 h-1 bg-electric-cyan ml-2"></div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center text-gray-400">2</div>
+                            <div class="w-12 h-1 bg-gray-600 ml-2"></div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-gray-600 rounded-full flex items-center justify-center text-gray-400">3</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Personal Information -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Full Name *</label>
+                            <input type="text" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email Address *</label>
+                            <input type="email" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="your.email@university.edu">
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">University/Institution *</label>
+                            <input type="text" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="Your institution name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Year of Study *</label>
+                            <select class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true">
+                                <option>Select year</option>
+                                <option>1st Year</option>
+                                <option>2nd Year</option>
+                                <option>3rd Year</option>
+                                <option>4th Year</option>
+                                <option>Graduate</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Team Information -->
+                    <div class="border-t border-gray-600 pt-8">
+                        <h3 class="text-xl font-semibold mb-6 text-electric-cyan">Team Information</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Team Name *</label>
+                                <input type="text" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="Choose a creative team name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Team Size</label>
+                                <select class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true">
+                                    <option>Individual (1 member)</option>
+                                    <option>Small Team (2-3 members)</option>
+                                    <option>Large Team (4-5 members)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills & Interests -->
+                    <div class="border-t border-gray-600 pt-8">
+                        <h3 class="text-xl font-semibold mb-6 text-neon-green">Skills & Interests</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <!-- @MAP: skills.map(skill => ( -->
+                            <label class="flex items-center space-x-2 cursor-pointer" data-mock="true">
+                                <input type="checkbox" class="w-4 h-4 text-electric-cyan bg-card-bg border-gray-600 rounded focus:ring-electric-cyan">
+                                <span class="text-sm">Web Development</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer" data-mock="true">
+                                <input type="checkbox" class="w-4 h-4 text-electric-cyan bg-card-bg border-gray-600 rounded focus:ring-electric-cyan">
+                                <span class="text-sm">Mobile Apps</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer" data-mock="true">
+                                <input type="checkbox" class="w-4 h-4 text-electric-cyan bg-card-bg border-gray-600 rounded focus:ring-electric-cyan">
+                                <span class="text-sm">AI/ML</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer" data-mock="true">
+                                <input type="checkbox" class="w-4 h-4 text-electric-cyan bg-card-bg border-gray-600 rounded focus:ring-electric-cyan">
+                                <span class="text-sm">IoT</span>
+                            </label>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center pt-8">
+                        <button type="button" class="px-6 py-3 border border-gray-600 text-gray-400 rounded-xl hover:border-electric-cyan hover:text-electric-cyan transition-colors" disabled>
+                            Previous
+                        </button>
+                        <button type="submit" class="bg-gradient-to-r from-electric-cyan to-neon-green text-deep-blue px-8 py-3 rounded-xl font-bold hover:scale-105 transition-transform duration-300" data-event="click:handleNextStep">
+                            Next Step
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Registration Section -->
+
+    <!-- @COMPONENT: Prizes Section -->
+    <section id="prizes" class="py-20 cyber-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Prizes & Recognition
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Exceptional rewards await the most innovative problem solvers.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- First Place -->
+                <div class="glass-morphism rounded-2xl p-8 text-center hover:scale-105 transition-transform duration-300 border-2 border-neon-green/50">
+                    <div class="w-20 h-20 bg-gradient-to-r from-neon-green to-electric-cyan rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-trophy text-deep-blue text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1st Place</h3>
+                    <div class="text-4xl font-black text-neon-green mb-4" data-mock="true">₹1,00,000</div>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li><i class="fas fa-check text-neon-green mr-2"></i>Cash Prize</li>
+                        <li><i class="fas fa-check text-neon-green mr-2"></i>IEEE Certificate</li>
+                        <li><i class="fas fa-check text-neon-green mr-2"></i>Industry Mentorship</li>
+                        <li><i class="fas fa-check text-neon-green mr-2"></i>Job/Internship Opportunities</li>
+                    </ul>
+                </div>
+                
+                <!-- Second Place -->
+                <div class="glass-morphism rounded-2xl p-8 text-center hover:scale-105 transition-transform duration-300 border-2 border-electric-cyan/50">
+                    <div class="w-20 h-20 bg-electric-cyan/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-medal text-electric-cyan text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">2nd Place</h3>
+                    <div class="text-4xl font-black text-electric-cyan mb-4" data-mock="true">₹50,000</div>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li><i class="fas fa-check text-electric-cyan mr-2"></i>Cash Prize</li>
+                        <li><i class="fas fa-check text-electric-cyan mr-2"></i>IEEE Certificate</li>
+                        <li><i class="fas fa-check text-electric-cyan mr-2"></i>Industry Recognition</li>
+                        <li><i class="fas fa-check text-electric-cyan mr-2"></i>Networking Access</li>
+                    </ul>
+                </div>
+                
+                <!-- Third Place -->
+                <div class="glass-morphism rounded-2xl p-8 text-center hover:scale-105 transition-transform duration-300">
+                    <div class="w-20 h-20 bg-gray-600/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-award text-gray-400 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">3rd Place</h3>
+                    <div class="text-4xl font-black text-gray-400 mb-4" data-mock="true">₹25,000</div>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li><i class="fas fa-check text-gray-400 mr-2"></i>Cash Prize</li>
+                        <li><i class="fas fa-check text-gray-400 mr-2"></i>IEEE Certificate</li>
+                        <li><i class="fas fa-check text-gray-400 mr-2"></i>Recognition Certificate</li>
+                        <li><i class="fas fa-check text-gray-400 mr-2"></i>Professional Network</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Additional Awards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-morphism rounded-xl p-6 text-center">
+                    <i class="fas fa-lightbulb text-electric-cyan text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Best Innovation</h4>
+                    <p class="text-sm text-gray-400" data-mock="true">₹15,000 + Certificate</p>
+                </div>
+                <div class="glass-morphism rounded-xl p-6 text-center">
+                    <i class="fas fa-users text-neon-green text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Best Team Work</h4>
+                    <p class="text-sm text-gray-400" data-mock="true">₹10,000 + Certificate</p>
+                </div>
+                <div class="glass-morphism rounded-xl p-6 text-center">
+                    <i class="fas fa-mobile-alt text-electric-cyan text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Best Mobile Solution</h4>
+                    <p class="text-sm text-gray-400" data-mock="true">₹10,000 + Certificate</p>
+                </div>
+                <div class="glass-morphism rounded-xl p-6 text-center">
+                    <i class="fas fa-leaf text-neon-green text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Most Sustainable</h4>
+                    <p class="text-sm text-gray-400" data-mock="true">₹10,000 + Certificate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Prizes Section -->
+
+    <!-- @COMPONENT: FAQ Section -->
+    <section id="faq" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-xl text-gray-300">
+                    Everything you need to know about HackX 2025.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- @MAP: faqs.map(faq => ( -->
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">Who can participate in HackX?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>HackX is open to all undergraduate and graduate students from recognized universities and institutions across India. Teams can have 1-5 members from the same or different institutions.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">What are the three stages of HackX?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>Stage 1: Problem Identification at institute level (Aug-Sep), Stage 2: Solution Design & Screening at state level, and Stage 3: Proof-of-Concept demonstration at the national conference.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">Is there any registration fee?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>No, registration for HackX is completely free. This is made possible through our partnership with IEEE and supporting industry partners.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">What kind of problems will we work on?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>You'll work on real industry challenges provided by our partner companies. These range from tech solutions in healthcare, finance, agriculture, smart cities, and sustainability to emerging technologies like AI/ML and IoT.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">Do I need prior hackathon experience?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>No prior hackathon experience is required. We welcome beginners and provide mentorship throughout all three stages. The focus is on learning and applying your skills to solve real problems.</p>
+                    </div>
+                </div>
+                
+                <div class="glass-morphism rounded-2xl overflow-hidden" data-mock="true">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-white/5 transition-colors" data-event="click:toggleFAQ">
+                        <span class="font-semibold">What support is provided during the event?</span>
+                        <i class="fas fa-chevron-down text-electric-cyan transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-400 hidden" data-implementation="Toggle visibility on click">
+                        <p>Participants receive mentorship from industry experts, access to technical resources, meals and accommodation support, and 24/7 technical assistance during the intensive phases.</p>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: FAQ Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 cyber-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-6 neon-text">
+                    Get In Touch
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Have questions? We're here to help you join the revolution.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="glass-morphism rounded-2xl p-8">
+                        <h3 class="text-2xl font-bold mb-6 text-electric-cyan">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-electric-cyan/20 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-envelope text-electric-cyan"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Email</p>
+                                    <p class="text-gray-400" data-mock="true">info@hackx2025.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-neon-green/20 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-phone text-neon-green"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Phone</p>
+                                    <p class="text-gray-400" data-mock="true">+91 98765 43210</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-electric-cyan/20 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-electric-cyan"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Address</p>
+                                    <p class="text-gray-400" data-mock="true">Nirma University, Sarkhej-Gandhinagar Highway, Ahmedabad, Gujarat 382481</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Media -->
+                        <div class="mt-8 pt-8 border-t border-gray-600">
+                            <h4 class="font-semibold mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-electric-cyan/20 rounded-xl flex items-center justify-center hover:bg-electric-cyan/40 transition-colors">
+                                    <i class="fab fa-twitter text-electric-cyan"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-electric-cyan/20 rounded-xl flex items-center justify-center hover:bg-electric-cyan/40 transition-colors">
+                                    <i class="fab fa-linkedin text-electric-cyan"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-electric-cyan/20 rounded-xl flex items-center justify-center hover:bg-electric-cyan/40 transition-colors">
+                                    <i class="fab fa-instagram text-electric-cyan"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-electric-cyan/20 rounded-xl flex items-center justify-center hover:bg-electric-cyan/40 transition-colors">
+                                    <i class="fab fa-discord text-electric-cyan"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- IEEE Partnership -->
+                    <div class="glass-morphism rounded-2xl p-8">
+                        <h4 class="text-xl font-bold mb-4 text-neon-green">IEEE Partnership</h4>
+                        <p class="text-gray-400 mb-4">
+                            HackX is proudly supported by IEEE, providing participants with access to technical resources and professional networking opportunities.
+                        </p>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-neon-green/20 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-certificate text-neon-green text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">IEEE Certification</p>
+                                <p class="text-sm text-gray-400">All participants receive IEEE certificates</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="glass-morphism rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold mb-6 text-electric-cyan">Send Message</h3>
+                    
+                    <form class="space-y-6" data-implementation="Implement contact form with validation">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Name *</label>
+                                <input type="text" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="Your full name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Email *</label>
+                                <input type="email" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Subject *</label>
+                            <input type="text" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors" data-mock="true" placeholder="What's this about?">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Message *</label>
+                            <textarea rows="5" class="w-full bg-card-bg border border-gray-600 rounded-xl px-4 py-3 focus:border-electric-cyan focus:outline-none transition-colors resize-none" data-mock="true" placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-electric-cyan to-neon-green text-deep-blue py-3 rounded-xl font-bold hover:scale-105 transition-transform duration-300" data-event="click:handleContactSubmit">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-electric-cyan rounded-lg flex items-center justify-center">
+                            <i class="fas fa-code text-deep-blue text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold neon-text">HackX</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Where Innovation Meets Industry - Bridging the gap between academic excellence and real-world solutions.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4 text-electric-cyan">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-electric-cyan transition-colors">About HackX</a></li>
+                        <li><a href="#stages" class="hover:text-electric-cyan transition-colors">Three Stages</a></li>
+                        <li><a href="#venue" class="hover:text-electric-cyan transition-colors">Venue Info</a></li>
+                        <li><a href="#prizes" class="hover:text-electric-cyan transition-colors">Prizes</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4 text-neon-green">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#faq" class="hover:text-neon-green transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-neon-green transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-neon-green transition-colors" data-mock="true">Guidelines</a></li>
+                        <li><a href="#" class="hover:text-neon-green transition-colors" data-mock="true">Code of Conduct</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4 text-electric-cyan">Stay Updated</h4>
+                    <p class="text-gray-400 mb-4 text-sm">Subscribe to get the latest updates about HackX 2025.</p>
+                    <div class="flex space-x-2">
+                        <input type="email" placeholder="Your email" class="flex-1 bg-card-bg border border-gray-600 rounded-lg px-3 py-2 text-sm focus:border-electric-cyan focus:outline-none" data-mock="true">
+                        <button class="bg-electric-cyan text-deep-blue px-4 py-2 rounded-lg text-sm font-medium hover:bg-electric-cyan/90 transition-colors" data-event="click:handleNewsletterSubscribe">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                    © 2025 HackX. All rights reserved. | Powered by Nirma University & IEEE
+                </p>
+                <div class="flex space-x-4 text-sm text-gray-400">
+                    <a href="#" class="hover:text-electric-cyan transition-colors" data-mock="true">Privacy Policy</a>
+                    <a href="#" class="hover:text-electric-cyan transition-colors" data-mock="true">Terms of Service</a>
+                    <a href="#" class="hover:text-electric-cyan transition-colors" data-mock="true">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // TODO: Implement business logic, API calls, and state management
+            
+            // Smooth scrolling for navigation links
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Countdown Timer Implementation
+            function updateCountdown() {
+                // Mock countdown - replace with actual event date
+                const eventDate = new Date('2025-08-01T00:00:00').getTime();
+                const now = new Date().getTime();
+                const distance = eventDate - now;
+
+                if (distance > 0) {
+                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                    const elements = {
+                        '[data-bind="countdown.days"]': days,
+                        '[data-bind="countdown.hours"]': hours,
+                        '[data-bind="countdown.minutes"]': minutes,
+                        '[data-bind="countdown.seconds"]': seconds
+                    };
+
+                    Object.entries(elements).forEach(([selector, value]) => {
+                        const element = document.querySelector(selector);
+                        if (element) element.textContent = value;
+                    });
+                }
+            }
+
+            setInterval(updateCountdown, 1000);
+            updateCountdown(); // Initial call
+
+            // FAQ Accordion Functionality
+            const faqButtons = document.querySelectorAll('[data-event="click:toggleFAQ"]');
+            faqButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.style.transform = 'rotate(180deg)';
+                    } else {
+                        content.classList.add('hidden');
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+
+            // Mobile Menu Toggle (placeholder for mobile nav)
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+
+            // Active Section Highlighting
+            function highlightActiveSection() {
+                const sections = document.querySelectorAll('section[id]');
+                const navLinks = document.querySelectorAll('nav a[href^="#"]');
+                
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-electric-cyan');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('text-electric-cyan');
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', highlightActiveSection);
+
+            // Form Validation Placeholder
+            const forms = document.querySelectorAll('form');
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form validation and submission
+                    console.log('Form submission intercepted for validation');
+                });
+            });
+
+            // Registration Counter Update (Mock)
+            function updateRegistrationCount() {
+                const counter = document.querySelector('[data-bind="registrationCount"]');
+                if (counter) {
+                    // Mock increasing registration count
+                    const currentCount = parseInt(counter.textContent.match(/\d+/)[0]);
+                    counter.textContent = `${currentCount + Math.floor(Math.random() * 3)} students registered`;
+                }
+            }
+
+            setInterval(updateRegistrationCount, 30000); // Update every 30 seconds
+        })();
+    </script>
+</body>
+</html>
